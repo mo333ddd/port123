@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>C.V - AHMED SAEED</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --accent: #ff6b35;
+        --panel-bg: rgba(0, 0, 0, 0.75);
+        --max-width: 1000px;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        font-family: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+        background-image: url("https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=1600&q=80");
+        background-size: cover;
+        background-attachment: fixed;
+        background-position: center;
+        color: #fff;
+        padding: 40px 20px;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        min-height: 100vh;
+      }
+      .overlay {
+        position: fixed;
+        inset: 0;
+        background: linear-gradient(180deg, rgba(0,0,0,0.35), rgba(0,0,0,0.45));
+        z-index: 0;
+        pointer-events: none;
+      }
+      .card {
+        z-index: 1;
+        width: 100%;
+        max-width: var(--max-width);
+        display: flex;
+        align-items: stretch;
+        position: relative;
+      }
+      /* الجزء الأيسر ثابت */
+      .left {
+        flex: 0 0 380px;
+        padding: 30px;
+        display: flex;
+        flex-direction: column;
+        gap: 22px;
+        align-items: center;
+        background: rgba(0,0,0,0.6);
+        position: fixed;
+        top: 40px;
+        left: 20px;
+        height: calc(100vh - 80px);
+        overflow-y: auto;
+        border-radius: 18px;
+      }
+      .right {
+        flex: 1;
+        padding: 40px;
+        background: linear-gradient(180deg, rgba(0,0,0,0.9), rgba(0,0,0,0.45));
+        margin-left: 420px; /* عرض الجزء الأيسر + gap */
+      }
+      .photo-wrap {
+        width: 180px;
+        height: 180px;
+        border-radius: 50%;
+        display: grid;
+        place-items: center;
+        background: linear-gradient(135deg, rgba(255,255,255,0.4), rgba(255,255,255,0.1));
+        padding: 8px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+      }
+      .photo-wrap img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        border-radius: 50%;
+        display: block;
+        border: 6px solid rgba(255,255,255,0.3);
+      }
+      .name {
+        text-align: center;
+        font-weight: 700;
+        font-size: 22px;
+        letter-spacing: 0.6px;
+        color: #fff;
+      }
+      .subtitle {
+        margin-top: 25px;
+        font-size: 36px;
+        color: #ffb88c;
+        text-align: center;
+        font-weight: 700;
+      }
+      .info-list { width: 100%; margin-top: 8px; }
+      .info-item {
+        display: flex;
+        justify-content: space-between;
+        gap: 8px;
+        padding: 8px 0;
+        align-items: center;
+        color: #fff;
+        border-bottom: 1px solid rgba(255,255,255,0.1);
+      }
+      .info-item strong { font-weight: 600; color: #ffb88c; }
+      .section {
+        margin-bottom: 25px;
+        border-bottom: 1px solid rgba(255,255,255,0.3);
+        padding-bottom: 15px;
+      }
+      .section h2 {
+        color: #ffb88c;
+        font-size: 22px;
+        margin-bottom: 10px;
+      }
+      .section p {
+        font-size: 16px;
+        color: #eee;
+        line-height: 1.8;
+        text-align: justify;
+      }
+      @media (max-width: 880px) {
+        body { padding: 20px; }
+        .card { flex-direction: column; }
+        .left {
+          position: relative;
+          flex: 0 0 auto;
+          flex-direction: row;
+          gap: 16px;
+          padding: 18px;
+          align-items: center;
+          height: auto;
+          margin-bottom: 20px;
+        }
+        .right { margin-left: 0; padding: 20px; }
+        .photo-wrap { width: 96px; height: 96px; }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="overlay" aria-hidden="true"></div>
+
+    <main class="card" role="main">
+      <aside class="left">
+        <div class="photo-wrap" title="Profile Photo">
+          <img src="./images/WhatsApp Image 2025-11-12 at 5.38.11 PM.jpeg" alt="Ahmed Saeed Photo" />
+        </div>
+
+        <div style="text-align: center; width: 100%">
+          <div class="name">AHMED SAEED AHMAED KHALLAF</div>
+          <div class="subtitle">C. V</div>
+        </div>
+
+        <div class="info-list">
+          <div class="info-item">
+            <span>Date of Birth</span><strong>02/10/1985</strong>
+          </div>
+          <div class="info-item">
+            <span>Mobile</span><strong>0565174320</strong>
+          </div>
+          <div class="info-item">
+            <span>Location</span><strong>Kingdom of Saudi Arabia</strong>
+          </div>
+          <div class="info-item">
+            <span>Email</span><strong>Ryioutgb256@gmail.com</strong>
+          </div>
+        </div>
+      </aside>
+
+      <section class="right">
+        <div class="section">
+          <h2>CAREER OBJECTIVE</h2>
+          <p>
+            Acquiring a challenging career opportunity with an international,
+            reputable, and dynamic organization that enables me to perfectly
+            utilize my capabilities to the maximum and enrich my knowledge and
+            practical experience.
+          </p>
+        </div>
+
+        <div class="section">
+          <h2>EDUCATION</h2>
+          <p>
+            Azhar High School Certificate<br />
+            Year of Graduation: 2003
+          </p>
+        </div>
+
+        <div class="section">
+          <h2>LANGUAGES</h2>
+          <p>
+            Arabic Language: Mother tongue<br />
+            English: Average
+          </p>
+        </div>
+
+        <div class="section">
+          <h2>WORK EXPERIENCE</h2>
+          <p>
+            Sue Chef - Almasah Tower Hotel Jeddah.<br />
+            Sue Chef - Head of Department - Fakhr Restaurants Company in Jeddah<br />
+            Worked as Chef (Junior) at Reef Oasis Hotel- Sharm Al Sheikh<br />
+            Worked as head of the department (Departy) at Hasaneen Restaurant Hotel – KSA<br />
+            Worked as head of the department (Departy) at Hotel of Simw Company for celebrations and nutrition- KSA<br />
+            Worked as head of the department (Departy) at Flo Company Hotel- Cairo<br />
+            Worked as head of the department (Departy) at Aprotal Oziz Hurghada<br />
+            Worked as Chef (First Chef) at Cairo Star Hotel<br />
+            Worked as Chef (second cook) at Aprotal Oziz Hurghada<br />
+            Worked as Chef (third cook) at Panorama Hotel Al Jona- Hurghada<br />
+            Worked as Chef (second cook) at Aprotal Oziz Hurghada<br />
+            Worked as Sous Chef at Diamond Tower Hotel - Jeddah
+          </p>
+        </div>
+
+        <div class="section">
+          <h2>PERSONAL SKILLS</h2>
+          <p>
+            Excellent English (written and spoken)<br />
+            Good adaptability to new situation<br />
+            Hard worker<br />
+            Challenger, self-motivated<br />
+            Well organized with high communication skill
+          </p>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
